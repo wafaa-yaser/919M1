@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موقع قبيلة الموالي</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap');
+
+        body {
+            /* التعديل هنا: اسم الصورة وامتدادها مطابق لصورتك في VS Code */
+            background-image: url('background.png'); 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            
+            font-family: 'Amiri', serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+
+        .main-container {
+            background: rgba(255, 255, 255, 0.2); /* شفافية لكي تظهر الخلفية خلف الأزرار */
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            border: 2px solid #ffffff;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            font-size: 35px;
+            margin-bottom: 30px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .button-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .nav-btn {
+            background-color: #4a441c;
+            color: white;
+            padding: 15px 30px;
+            font-size: 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            transition: 0.3s;
+            display: block;
+        }
+
+        .nav-btn:hover {
+            background-color: #d1c84a;
+            color: #4a441c;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <h1>موقع قبيلة الموالي</h1>
+        <div class="button-grid">
+            <a href="diwan.html" class="nav-btn">ديوان الشعر</a>
+            <a href="sheikhs.html" class="nav-btn">شعراء الموالي</a>
+            <a href="poets.html" class="nav-btn">ديوان شعراء الموالي</a>
+            <a href="my-page.html" class="nav-btn">صفحتي</a>
+        </div>
+    </div>
+
+</body>
+</html>

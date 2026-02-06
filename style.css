@@ -1,0 +1,8 @@
+body {
+    background-color: #0aa043; /* لون الخلفية */
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+h1 {
+    color: rgb(5, 3, 3); /* لون الخط */
+}

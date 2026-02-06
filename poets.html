@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ديوان شعراء الموالي</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Aref+Ruqaa:wght@400;700&display=swap');
+
+        body {
+            background-image: url('background.png'); /* نفس خلفية الصفحة الرئيسية للانسجام */
+            background-size: cover;
+            background-attachment: fixed;
+            font-family: 'Amiri', serif;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .main-diwan {
+            background: rgba(255, 253, 240, 0.95); /* لون ورقي قديم */
+            max-width: 900px;
+            width: 100%;
+            padding: 40px;
+            border-radius: 20px;
+            border: 8px double #4a441c; /* إطار ملكي */
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+
+        h1 {
+            font-family: 'Aref Ruqaa', serif;
+            color: #4a441c;
+            text-align: center;
+            font-size: 40px;
+            margin-bottom: 50px;
+            border-bottom: 2px solid #d1c84a;
+            display: block;
+            padding-bottom: 10px;
+        }
+
+        .poem-card {
+            background: white;
+            margin-bottom: 40px;
+            padding: 25px;
+            border: 1px solid #d1c84a;
+            border-radius: 10px;
+            position: relative;
+            transition: 0.3s;
+        }
+
+        .poem-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 5px 15px rgba(142, 126, 28, 0.2);
+        }
+
+        .poem-header {
+            color: #8e7e1c;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .poem-header::before, .poem-header::after {
+            content: " ⚜️ ";
+            margin: 0 10px;
+        }
+
+        .poem-content {
+            line-height: 2;
+            font-size: 22px;
+            color: #2c2c2c;
+            text-align: center;
+            white-space: pre-line;
+        }
+
+        .signature {
+            margin-top: 15px;
+            text-align: left;
+            font-weight: bold;
+            color: #4a441c;
+            font-style: italic;
+        }
+
+        .back-btn {
+            margin-top: 40px;
+            text-decoration: none;
+            color: white;
+            background: #4a441c;
+            padding: 12px 40px;
+            border-radius: 50px;
+            font-weight: bold;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .back-btn:hover { background: #2c2c2c; }
+
+    </style>
+</head>
+<body>
+
+    <div class="main-diwan">
+        <h1>ديوان شعراء قبيلة الموالي</h1>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                كنّا نكتب بلا وزنٍ ولا قياسِ
+                وفجأة صار الشعرُ عندنا ارتياسِ
+                لم نعرف البحرَ إلا بالخطأِ الأولِ
+                واليومَ صار الإيقاعُ عندنا إحساسِ
+            </div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                يا سعود انا جيتك من الهم يا سعود .. وش قولتك بلي مفارق حبيبه
+                ياخوك قلبي من عنا البعد ملهود .. من عقبهم صارت حياتي مُريبه
+                ويا سعود انا قلبي به مزون ورعود .. من جور حسرات اليالي الصعيبه 
+                شوقيي لمسلوب الحشا طالب الزود .. ومن داخل الخفاق يسعر لهيبه 
+                العاشق الولهان علدوم مقرود .. يدور على وصل المحبه بالحبيبه 
+            </div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-header">هجيني</div>
+            <div class="poem-content">
+                البارحه العين مانامت .. عيت فلا باتت العيني
+                من لذت النوم ماضاقت .. وهواجيس الفكر تاتيني 
+                العين مباتت وله ارتاحت .. ولضاق النوم جفن عيني
+                والدله بطارف النار فاحت .. وياهجسي الشعر قهويني 
+                وهموم عن القلب مازاحت .. وطوح الصوت على الهجيني
+            </div>
+            <div class="signature">الشاعر ابو حسين النعيمي</div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                صــح البــــدن ياسليل المداهيل .. ياراعي الطولات وخشـّم النفيله
+                نعيم ولكم صولات ع سبق الخيل .. زبن الضعوف بالاعجاف المحيله 
+            </div>
+            <div class="signature">أبو عثمان الموالي 🖋️</div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                ترى الحياء متبوع لوغيب سهيل .. ومدن بنات الفكــر مضحى بليله
+                وذعذع نسيم القاف من خير تآويل .. من يمنة ابن النعيم لب الحصيله
+                وهيج بي الگيفان كن طافگ النيل .. في مدها والجزر دويه مهيله
+                وطرشتله عرمات من سبق الخيل .. تحمل سلام وطيب شقر الشليله
+            </div>
+            <div class="signature">شموخ الذيب 🖋️</div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                خليك من خلن تخلى وخلاك .. خلن تخلا لاتخلي خليلك
+                خلن تخلخل داخلن في خلاياك .. يخليك خالي بالخلا من خوي لك 
+                حل الحبل بالحال الحبل برشاك .. حيله لحاله لا تحله حليلك 
+                حلو الحلايه بحال يتحلى حلايات .. يحل البلا بالحال ويحل حيلك
+            </div>
+        </div>
+
+        <div class="poem-card">
+            <div class="poem-content">
+                من روس قومن مجدهم عانق الغيم
+                واثـنـي لـربعي وافـــــتــخـر واتـلـزم
+                ان قـلـت الـفـزعات وان حـدك الضيـم
+                بــــــــعـيـــــال داخـول الموالي تحزم
+            </div>
+            <div class="signature">زيد بن عويد الملوح</div>
+        </div>
+
+    </div>
+
+    <a href="index.html" class="back-btn">← العودة للرئيسية</a>
+
+</body>
+</html>

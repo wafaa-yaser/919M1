@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ديوان الشاعر مازن الموالي</title>
+    <style>
+        /* إعدادات الصفحة العامة */
+        body {
+            background-color: #d1c84a; /* لون الخلفية الذهبي الخاص بك */
+            font-family: 'Times New Roman', Times, serif;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 30px 15px;
+        }
+
+        /* عنوان الديوان الكبير */
+        .main-header {
+            color: #4a441c;
+            font-size: 32px;
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px double #4a441c;
+            padding-bottom: 10px;
+        }
+
+        /* تنسيق كرت القصيدة */
+        .poem-card {
+            background-color: #fffdf0; /* لون ورق قديم */
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            max-width: 750px;
+            width: 100%;
+            border: 2px solid #8e7e1c;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        /* عناوين القصائد */
+        .poem-card h2 {
+            color: #8e7e1c;
+            font-size: 24px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #d1c84a;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+
+        /* تنسيق أبيات الشعر */
+        .verse-line {
+            font-size: 21px;
+            line-height: 2;
+            color: #2c2c2c;
+            margin-bottom: 10px;
+        }
+
+        /* تنسيق النصوص النثرية */
+        .prose-text {
+            font-size: 20px;
+            line-height: 1.8;
+            color: #333;
+            padding: 10px;
+            text-align: justify;
+            direction: rtl;
+        }
+
+        /* زر العودة */
+        .nav-button {
+            text-decoration: none;
+            color: white;
+            background-color: #4a441c;
+            padding: 12px 35px;
+            border-radius: 30px;
+            font-weight: bold;
+            font-size: 18px;
+            margin-top: 20px;
+            transition: 0.3s;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .nav-button:hover {
+            background-color: #2c2c2c;
+            transform: scale(1.05);
+        }
+
+        .divider {
+            color: #d1c84a;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="main-header">ديوان الشاعر مازن الموالي</h1>
+
+    <div class="poem-card">
+        <h2>فخر الموالي والنسب</h2>
+        <div class="verse-line">١. مازن يفخر بالموالي والنسب ... أهل الرياسة والسيوف والأدب</div>
+        <div class="verse-line">٢. خيالة البيضا زحول في اللقاء ... ٣. تاريخهم مجد صفا مثل الذَّهَبْ</div>
+        <div class="verse-line">٤. سل عن "أبا ريش" وعن فرسانهم ... ٥. كم كسروا للضد من صم الخطب</div>
+    </div>
+
+    <div class="poem-card">
+        <h2>عزوتي الموالي</h2>
+        <div class="verse-line">١. سَلِّمْ عَلَى رَبْعِي هَلَ الطِّيبِ وَالْجُودِ ... قَبِيلَةِ الْمَوَالِي عَمُودِ الشَّجَاعَةْ</div>
+        <div class="verse-line">٢. أَهْلَ "الْقُبَيْبَةِ" حِصْنُهُمْ دَايِمْ صِمُودِ ... حُكَّامِ بَرٍّ.. مَا لِغِيرِي طَاعَةْ</div>
+        <div class="verse-line">٣. "كَنْعَانَ" فِيهِمْ لِلْمِعَادِي كَمَا الْعُودِ ... يِحْمِي الصَّغِيرِ وَيِكْرِمُهْ فِي مِجَاعَةْ</div>
+        <div class="verse-line">٤. وَ"فَارِسْ" بَطَلْ مَشْهُودْ لَهْ بِالْفِعْلِ زُودِ ... خَيَّالِ شَقْحَا.. مَا يِعْرِفِ الْوِجَاعَةْ</div>
+        <div class="verse-line">٥. "أَبُو رِيشَةَ" الَّذِي مَجْدُهْ بِلَا حُدُودِ ... تَاجِ الْمَعَالِي.. وَالْفَخْرِ لَهْ صَنَاعَةْ</div>
+        <div class="verse-line">٦. عِزْوَةْ "حَيَّارٍ" تِشْهَدْ لَهُومِ الأُسُودِ ... تَارِيخُهُمْ يِبْقَى لِيُومِ السَّاعَةْ</div>
+    </div>
+
+    <div class="poem-card">
+        <h2>لفى رمضان وحنا بعاد</h2>
+        <div class="verse-line">لفى رمضان وحنّا لسا بعايد</div>
+        <div class="verse-line">ما ظنتي بالعيد نلفي قرايب</div>
+        <div class="divider">___________________________</div>
+        <div class="verse-line">لي جا العيد وحنّا لسا بعايد</div>
+        <div class="verse-line">شلون نعيد وحنّا مو حذايب</div>
+    </div>
+
+    <div class="poem-card">
+        <h2>عيد واني غريب</h2>
+        <div class="prose-text">
+            جانا العيد قريب واني عن شوفت هلي محروم وعن بلادي بعيد مغرب بهل غربة غريب وما عندي قريب. شلون تريدوني أبهَج بالعيد واني عن يلي احبهم بعيد؟
+        </div>
+    </div>
+
+    <a href="index.html" class="nav-button">← العودة للرئيسية</a>
+
+</body>
+</html>
